@@ -1,4 +1,4 @@
-# Notes about autonomous opmode development
+## Notes about autonomous opmode development
 - Last season's navigation subsystem code was not working properly
 - Began writing backup autonomous code using setPower-based driving and timing (11/2/2022)
 - Began incorporating RoadRunner into codebase. Was not able to successfully complete the tuning process with enough time to write autonomous OpMode (11/3/2022)
