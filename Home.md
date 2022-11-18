@@ -5,3 +5,8 @@
 - Found that power/timing code from 11/2 was not working predictably—probably because of differences in battery voltage (11/3/2022)
 - Took setPower/timing code and added a new method to drivetrain that allows driving based on setVelocity, which should be more resilient to voltage changes (11/3/2022)
 - Wrote autonomous opmode that senses team signal sleeve and parks—reliably?—in correct signal zone. Wrote for left-hand starting position. Need to yet test how well it works on the right-hand starting position (11/3/2022)
+- Was able to add RoadRunner code and successfully tune it (after three sessions). Drive positioning with RoadRunner working well.
+  - Could be more precise with further tuning perhaps.
+  - Getting best results by using separate trajectory segments—forward, turn, etc.
+  - Splines were working but proved hard to design well given the limited space on the field.
+  - For some reason, even redoing strafe tuning, bot was not strafing far enough. Ended up not using strafing during autonomous.
